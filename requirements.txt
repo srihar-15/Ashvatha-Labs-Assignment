@@ -1,0 +1,5 @@
+streamlit
+ollama
+Pillow
+pydantic
+google-generativeai
